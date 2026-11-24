@@ -1,0 +1,25 @@
+# Local workspaces and test caches
+.venv/
+.workbuddy/
+.pytest_cache/
+**/__pycache__/
+*.py[cod]
+
+# PyInstaller and unpacked distribution files
+/build/
+/dist/
+/PDFLens/
+
+# Release archives are uploaded as GitHub Release assets
+*.zip
+
+# Local Adobe samples and reverse-engineering evidence are not published
+/acrobat-analysis.cany/
+/rea-evidence.json
+*.exe
+*.dll
+*.api
+*.pdb
+
+# Local application settings
+*.ini

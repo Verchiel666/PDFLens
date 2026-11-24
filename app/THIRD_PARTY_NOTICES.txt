@@ -1,0 +1,15 @@
+PDFLens 第三方组件说明
+
+本软件是独立实现，不包含或调用 Adobe Acrobat 的代码、插件或运行库。
+
+运行时组件：
+- PySide6 / Qt for Python：按 LGPLv3 使用未修改的动态库。采用 onedir 分发，保留动态库，用户可调试和替换其 Qt 修改版本。
+- pypdfium2：Apache-2.0 / BSD-3-Clause；PDFium 使用 BSD 风格许可证。
+- pypdf：BSD-3-Clause。
+- img2pdf：LGPLv3；作为未修改的 Python 包使用，用于图片嵌入与页面布局。
+- Pillow：MIT-CMU；用于图片解码和透明图片兼容处理。
+- pikepdf：MPL-2.0；lxml：BSD-3-Clause；由 img2pdf 依赖引入。
+- Python：PSF License。
+- PyInstaller：仅作为构建工具；其 bootloader 按上游分发例外使用。
+
+随包 licenses 目录收集构建环境中匹配版本的许可证文本。PDFium 第三方依赖可能随版本变化，再分发前必须重新核对，不应把本说明视为完整法律意见。
